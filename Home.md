@@ -2,6 +2,5 @@
 |:--------------------------------------: |:----| 
 |**Group Number**| x     |                        
 |**Project title** | Spending Tracker   |                       
-|Markus Heikkinen|         |                 
-                             
-|Evaluation mode |      |       
+|Markus Heikkinen|         |                                          
+|Evaluation mode | x     |       
