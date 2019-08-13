@@ -1,4 +1,4 @@
-* [Group information](home)
+* [Group information](home page)
 * [DL1. RESTful API description](RESTTful-API-description)
 * [DL2. Backend](Database-design-and-implementation)
 * [DL3. RESTful API design](RESTful-API-design)
