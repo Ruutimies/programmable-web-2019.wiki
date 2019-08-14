@@ -33,7 +33,7 @@ ___
 |API Entry point|x||||| 
 |Users|x|||x|x|  
 |Wallet|x|||x||  
-|Categories|x|x|x||| 
+|Categories|x|x||x|| 
 
 ~~:pencil2: *Do not forget to include the sequence diagram*~~
 
