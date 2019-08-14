@@ -173,126 +173,24 @@ ___
 
 
 ## API design
-
 ---
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
-
-<bloquote>
-<p>Use any of the tools presented in Exercise 2 and 3 (e.g. Apiary) to document the API. Follow the format specified in that exercise also.
-You can take the <a href="https://developer.paypal.com/docs/api/">Paypal REST API</a> or <a href="http://docs.tvflix.apiary.io/">TVflix service REST API</a> (created by previous year students) as a model. 
-
-
-For all resources you must cover:
-<ul>
-<li>The possible HTTP methods exposed by this resource</li>
-<li>The headers in the request and responses</li>
-<li>The media type utilized (in the response Content-Type header). If you are utilizing your own media-type you must describe it in the section Own media type implementation.</li>
-<li>If you are using an hypermedia type you must provide the profile utilized, including. 
-<ul>
-<li>Link relations. Include methods and format of the requests if they are defined in the media type. Use as much as possible IANA defined relations.</li>
-<li>Semantic descriptors. If you utilize a descriptor used in some other profile (e.g. <a href="http://schema.org/docs/schemas.html">schema.org</a>) provide the link. </li>
-<li>If you are extending other profiles, do not forget to link to the extended profile.</li></ul></li>
-<li>The format of the HTTP response body, providing a clear example. If necessary, comment the example.</li>
-<li>The format of the HTTP request body (just for PUT/POST), providing a clear example. If necessary, comment the example.</li>
-<li>The error conditions, status code and format of the error response, providing a clear example.</li></ul>
-
-</bloquote>
-
-</details>
-
----
-
----
-<details>
-<summary>
-:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 13.5 points)</strong>
-</summary>
-
-<bloquote>
-You can get a maximum of 13.5 points in this section:
-<ul>
-<li> You are using a hypermedia API: <strong>3.0</strong></li>
-<li>Each request has the correct media type: <strong>0.5</strong></li>
-<li>The media type is used according to its specification: <strong>1.5</strong></li>
-<li>Link relations are described (either in the profile for hypermedia types, or in the resource documentation for the CRUD approach): <strong>1.0</strong>
-	<ul>
-		<li>Do not forget you can use link relations from <a href="http://www.iana.org/assignments/link-relations/link-relations.xhtml">http://www.iana.org/assignments/link-relations/link-relations.xhtml</a></li>
-	</ul>
-</li>
-<li>Attributes are clearly explained ( either in the profile - for hypermedia types - or in the resource documentation - for the CRUD approach -): <strong>1.0</strong></li>
-<li>Examples are provided for each request: <strong>0.5</strong></li>
-<li>Examples provided for each request do not contain errors: <strong>0.5</strong></li>
-<li>Examples are provided for each response: <strong>1.0</strong></li>
-<li>Examples provided for each response do not contain errors: <strong>1.0</strong></li>
-<li>Examples includes error responses <strong>0.25</strong></li>
-<li>Examples provided in error responses do not contain errors <strong>0.25</strong></li>
-<li>Examples have correct headers: <strong>0.5</strong></li>
-<li>Profiles are linked in each response (only for hypermedia APIs, CRUD implementation receive 0 points in this section): <strong>0.5</strong></li>
-<li>Examples use correct status codes: <strong>1.0</strong></li>
-<li>Design is coherent: <strong>1.0</strong></li>
-</ul>
-</bloquote>
-
-</details>
-
----
-
-
-
 :pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
-
+---
 
 
 ## REST conformance
 
 ---
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
 
-<bloquote>
-Explain briefly how your API meets REST principles. Focus specially in the four principles: <strong>Addressability, Uniform interface, Connectedness, Statlessness</strong>
+The Web API has 3 main objects and every one of them has their own address, or uri.
 
-</bloquote>
+Users are located at /api/users/
 
-</details>
+wallet items are located at /api/<user>/money
 
+categories are located at /api/<user>/categories/
 ---
 
----
-<details>
-<summary>
-:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Evaluation criteria(max 8 points)</strong>
-</summary>
-
-<bloquote>
-You can get a maximum of 8 points in this section:
-<ul>
-	<li>The justification is clear and coherent, and shows an understanding of REST principles: <strong>2.0</strong></li>
-	<li>The Api is addressable (no errors regarding addressability): <strong>1.0</strong></li>
-	<li>The Api uses correctly the uniform interface: <strong>1.0</strong></li>
-	<li>The Api does not hold state in the server: <strong>0.5</strong></li>
-	<li>The different resources of the API are connected, that is there are not isolated resources: <strong>2.0</strong>
-		<ul>
-			<li>isolated resource is a resource that either is not linked to from anywhere, or doesn't contain links itself</li>
-		</ul>
-	</li>
-	<li>Protocol semantics are clearly provided either by the response or by the profile (If you are using a CRUD API you won't get points in this section): <strong>1.5</strong>
-</ul>
-
-</bloquote>
-
-</details>
-
----
-
-
-
-:pencil2: *Write here your text*
 
 
 
