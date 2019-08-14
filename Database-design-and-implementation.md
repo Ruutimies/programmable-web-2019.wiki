@@ -3,7 +3,7 @@
 ## Database design
 ---
 
-db.models.png
+![](https://github.com/Ruutimies/programmable-web-2019/blob/master/WikiDocs/db_models.PNG)
 
 ---
 ## Resources allocation 
