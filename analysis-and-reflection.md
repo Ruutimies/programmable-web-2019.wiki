@@ -27,6 +27,10 @@
 
 - User authentication - Specific data can only be handled by authored user
 
+- More comprehensive command line application
+   
+    * Database management from the command line
+
 ---
 
 ## Lessons learnt
