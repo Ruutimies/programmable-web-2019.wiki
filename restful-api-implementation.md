@@ -9,7 +9,7 @@
 |Entry point|x| 
 |User|x|x||x| 
 |Wallet|x|x| 
-|Categories|x|x| 
+|Categories|x|x|x|
 
 ---
 
