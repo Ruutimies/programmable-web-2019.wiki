@@ -182,13 +182,44 @@ ___
 
 ---
 
+### Resources
+
 The Web API has 3 main objects and every one of them has their own address, or uri.
 
 Users are located at /api/users/
 
-wallet items are located at /api/<user>/money
+wallet items are located at /api/user/money
 
-categories are located at /api/<user>/categories/
+categories are located at /api/user/categories/
+
+### Methods
+
+- POST:  Create models and objects
+
+- GET: Query wanted resources
+
+- DELETE: Delete models
+
+- PUT: Change model state
+
+### Mimetype
+
+- application/json
+
+### Statelessness
+
+When API gets a call, it will validate the data and send it forward to the database back end.
+
+### Connectedness
+
+All of the resources are connected.
+
+- Creating a user will give you uris for wallet and categories resources
+
+- Errors have links to original resource
+
+- API has a starting point where it provides all the resources. This is a good place to start navigating.
+
 ---
 
 
