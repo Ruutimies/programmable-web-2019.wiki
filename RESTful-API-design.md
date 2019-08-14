@@ -16,7 +16,7 @@
 |Categories| /api/categories/user/ | Users wallet categories |
 
 
-:pencil2: *Draw here your state machine diagram*
+![](https://github.com/Ruutimies/programmable-web-2019/blob/master/docs/diagrams/sequencer.png)
 
 ---
 
