@@ -4,6 +4,8 @@
 
 ---
 
+- See the this repository's Projects tab for future ideas
+
 - Better documentation and resource naming. The names might not be optimal or descriptive enough.
 
 - More methods for resource:
