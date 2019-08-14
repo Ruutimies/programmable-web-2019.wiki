@@ -4,8 +4,12 @@
 
 ---
 
-:pencil2: *Write here your text*
-
+|**Resource** | **GET**|**POST**|**PUT**|**DELETE**|
+|:-----------:|:------:|:------:|:-----:|:--------:|
+|Entry point|x| 
+|User|x|x||x| 
+|Wallet|x|x| 
+|Categories|x|x| 
 
 ---
 
