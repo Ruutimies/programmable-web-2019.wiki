@@ -3,7 +3,10 @@
 
 Unit and functionality tests
 
-75% code coverage with 13 tests
+54% code coverage with 13 tests
+
+![](https://github.com/Ruutimies/programmable-web-2019/blob/master/docs/coverage.PNG)
+
 
 ---
 
