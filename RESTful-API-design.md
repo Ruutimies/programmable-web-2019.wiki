@@ -71,7 +71,7 @@ categories are located at /api/user/categories/
 
 - DELETE: Delete models
 
-- PUT: Change model state
+- PATCH: Partially modify object
 
 ### Mimetype
 
