@@ -44,7 +44,7 @@ ___
 
 ### Link to the Swagger documentation on pythonanywhere
 
-Link in the 
+http://alamolo.pythonanywhere.com/api/doc
 
 ---
 
