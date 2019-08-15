@@ -4,12 +4,12 @@
 
 ---
 
-|**Resource** | **GET**|**POST**|**PUT**|**DELETE**|
-|:-----------:|:------:|:------:|:-----:|:--------:|
+|**Resource** | **GET**|**POST**|**PUT**|**PATCH**|**DELETE**|
+|:-----------:|:------:|:------:|:-----:|:-------:|:--------:|
 |Entry point|x| 
-|User|x|x||x| 
+|User|x|x|||x| 
 |Wallet|x|x| 
-|Categories|x|x|x|
+|Categories|x|x||x|
 
 ---
 
