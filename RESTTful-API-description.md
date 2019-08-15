@@ -42,6 +42,16 @@ and the client will add them to database properly.
 ## Related work
 ---
 
+Interesting APIs from the internet.
+
+- https://api.youneedabudget.com/v1#/
+
+- https://tempoplugin.jira.com/wiki/spaces/JTMT/pages/78381258/Teams+REST+API+Guide
+
+More APIs on the internet https://www.programmableweb.com/category/budget/api
+
+Interesting resources for models and learning.
+
 ---
 
 
