@@ -2,7 +2,6 @@
 ## Overview
 ---
 
-http://alamolo.pythonanywhere.com/api/doc
 
 Spending Tracker Web API is a product for people who want to take their finances to the next level. This Web API is made
 for personal or business use.
